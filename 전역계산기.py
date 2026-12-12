@@ -17,28 +17,28 @@ BRANCH_INFO = {
         "slogan": "단결! 튼튼한 육군",
         "accent": "#2E5A27",
         "badge": "ARMY · 18M",
-        "image_path": BASE_DIR / "images" / "army.jpg",
+        "image_path": BASE_DIR / "army.jpg",
     },
     "해군": {
         "months": 20,
         "slogan": "필승! 바다를 지키는 해군",
         "accent": "#1B3B6F",
         "badge": "NAVY · 20M",
-        "image_path": BASE_DIR / "images" / "navy.jpg",
+        "image_path": BASE_DIR / "navy.jpg",
     },
     "공군": {
         "months": 21,
         "slogan": "보라매! 하늘을 지키는 공군",
         "accent": "#2563EB",
         "badge": "AIR FORCE · 21M",
-        "image_path": BASE_DIR / "images" / "airforce.jpg",
+        "image_path": BASE_DIR / "airforce.jpg",
     },
     "해병대": {
         "months": 18,
         "slogan": "귀신 잡는 해병! 무적해병",
         "accent": "#B91C1C",
         "badge": "ROKMC · 18M",
-        "image_path": BASE_DIR / "images" / "rokmc.jpg",
+        "image_path": BASE_DIR / "rokmc.jpg",
     },
 }
 
@@ -59,7 +59,6 @@ def calculate_discharge_date(enlist_date: datetime.date, months: int) -> datetim
     return target - datetime.timedelta(days=1)
 
 
-# 상단 중앙 "충성" 출력
 st.markdown(
     '<div style="text-align: center; padding: 18px 0 6px 0;">'
     '<div style="font-size: 5rem; font-weight: 900; letter-spacing: 0.25em; line-height: 1.1; color: #111827;">충성</div>'
@@ -70,7 +69,6 @@ st.markdown(
 
 st.divider()
 
-# 군 선택 창
 st.markdown(
     "<h3 style='text-align: center; margin-bottom: 8px;'>군(軍)을 선택하세요</h3>",
     unsafe_allow_html=True,
